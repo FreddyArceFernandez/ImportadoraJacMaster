@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>VENTA DE EQUIPOS DE COMPUTACIÓN Y TECNOLOGÍA EN GENERAL - JAC</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Encuentra las mejores tarjetas gráficas, computadoras, monitores e impresoras en nuestra tienda. Ofrecemos una amplia selección de productos de alta calidad a precios competitivos. ¡Compra ahora y mejora tu experiencia informática!">
+    <meta name="keywords" content="tarjetas gráficas, computadoras, monitores, impresoras">
+    <link rel="canonical" href="https://importadorajac.com">
+
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/JAC.png">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/templatemo.css">
+    <link rel="stylesheet" href="./assets/css/custom.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="./assets/css/fontawesome.min.css">
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+
+
+</head>
+
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-light d-none d-lg-block" id="templatemo_nav_top">
+        <div class="container text-light">
+            <div class="w-100 d-flex justify-content-between">
+                <div>
+                    <i class="fa fa-envelope mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none"
+                        href="mailto:jorgealejandrococa1987@gmail.com">jorgealejandrococa1987@gmail.com</a>
+                    <i class="fa fa-phone mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="tel:+591 69499844">+591
+                        69499844</a>
+                </div>
+                <div>
+                    <a class="text-light fs-5" href="https://www.facebook.com/profile.php?id=61554301181210"
+                        target="_blank" rel="sponsored"><i class="fab fa-facebook-f fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light fs-5" href="https://www.linkedin.com/in/jac-importadora-0a5060268/"
+                        target="_blank"><i class="fab fa-linkedin fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light fs-5" href="https://wa.me/+59169499844" target="_blank"><i
+                            class="fab fa-whatsapp fa-sm fa-fw me-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <nav class="navbar navbar-expand-lg navbar-light shadow bg-sblack">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand text-success align-self-center" href="/">
+                <img class="img-profile" src="assets/img/reverseJAC.png" alt="Jac Logo" style="width: 150px;">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#templatemo_main_nav" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation" style="background-color: #ff0000; color: #ffffff;">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="align-self-center collapse navbar-collapse flex-fill d-lg-flex justify-content-lg-between"
+                id="templatemo_main_nav">
+                <div class="flex-fill">
+                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/shop">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+
+                            <a class="nav-link text-white" href="/about">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+
+                            <a class="nav-link text-white" href="/contact">Contactos</a>
+                        </li>
+                    </ul>
+                </div>
+                <a class="d-flex align-items-center text-white no-underline" href="https://wa.me/+59169499844"
+                    target="_blank">
+                    <i class="fab fa-whatsapp me-2 text-success "></i>
+                    <p class="mb-0">+591 69499844</p>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <section class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row align-items-center py-5">
+                <div class="col-md-8">
+                    <h1>Sobre Nosotros</h1>
+                    <p>
+                        Somos una empresa orgullosamente cochabambina con presencia en varias ciudades de bolivia,
+                        especializada en el equipamiento de oficinas para las empresas e instituciones mas importantes
+                        del pais,
+                        ofrecemos soluciones mediante la provision de equipos de computacion, equipos tecnologicos en
+                        general,
+                        mobiliario y enseres para su oficina. proveemos servicio de mantenimiento para todos los bienes
+                        de nuestro catalogo.
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <img src="assets/img/reverseJAC.png" alt="About Hero">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mt-4 text-center">
+                    <div class="bg-danger text-white p-4">
+                        <h2>Misión</h2>
+                        <p>
+                            Proveer equipos de las mejores marcas del mercado ofreciendo productos de calidad de manera
+                            puntual y eficiente a nivel nacional e internacional.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 mt-4 text-center">
+                    <div class="bg-danger text-white p-4">
+                        <h2>Visión</h2>
+                        <p>
+                            Convertirnos en la empresa lider en el rubro teniendo en nuestra cartera de clientes
+                            a las empresas mas grandes del pais.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="row text-center pt-5 pb-3">
+            <div class="col-lg-6 m-auto">
+                <h1 class="h1 text-danger logo">Nuestros Servicios</h1>
+
+                <p>
+
+                </p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6 col-lg-3 pb-5">
+                <div class="h-100 py-5 services-icon-wap shadow" onmouseover="changeColor(this, 'white')"
+                    onmouseout="changeColor(this, 'black')">
+                    <div class="h1 text-danger text-center"><i class="fa fa-truck fa-lg"></i></div>
+                    <h2 class="h5 mt-4 text-center">Servicios Delivery</h2>
+                    <p class="overlay-text">Entregas a nivel nacional</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 pb-5">
+                <div class="h-100 py-5 services-icon-wap shadow" onmouseover="changeColor(this, 'white')"
+                    onmouseout="changeColor(this, 'black')">
+                    <div class="h1 text-danger text-center"><i class="fas fa-exchange-alt"></i></div>
+                    <h2 class="h5 mt-4 text-center">Compras por mayor</h2>
+                    <p class="overlay-text">Contamos con el stock suficiente para abastecer tu pedido</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 pb-5">
+                <div class="h-100 py-5 services-icon-wap shadow" onmouseover="changeColor(this, 'white')"
+                    onmouseout="changeColor(this, 'black')">
+                    <div class="h1 text-danger text-center"><i class="fa fa-percent"></i></div>
+                    <h2 class="h5 mt-4 text-center">Cotizacion</h2>
+                    <p class="overlay-text">Realiza tu cotizacion por esta pagina o por WhatsApp sin ningun costo</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 pb-5">
+                <div class="h-100 py-5 services-icon-wap shadow" onmouseover="changeColor(this, 'white')"
+                    onmouseout="changeColor(this, 'black')">
+                    <div class="h1 text-danger text-center"><i class="fa fa-user"></i></div>
+                    <h2 class="h5 mt-4 text-center">Atencion al Cliente</h2>
+                    <p class="overlay-text">Cobertura de la garantia de nuestros productos las 24 horas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-light py-5">
+        <div class="container my-4">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+                    <h1 class="h1 text-danger logo">TRABAJAMOS CON LAS SIGUIENTES MARCAS</h1>
+                    <p>
+
+                    </p>
+                </div>
+                <div class="col-lg-9 m-auto tempaltemo-carousel">
+                    <div class="row d-flex flex-row">
+                        <div class="col-1 align-self-center">
+                            <a class="h1" href="#templatemo-slide-brand" role="button" data-bs-slide="prev">
+                                <i class="text-light fas fa-chevron-left"></i>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <div class="carousel slide carousel-multi-item pt-2 pt-md-0" id="templatemo-slide-brand"
+                                data-bs-ride="carousel">
+                                <div class="carousel-inner product-links-wap" role="listbox">
+                                    <div class="carousel-item active">
+                                        <div class="row">
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img"
+                                                        src="assets/img/marcas/applee.png" alt="Brand Logo" "></a>
+                                            </div>
+                                            <div class=" col-3 p-md-5">
+                                                    <a href="#"><img class="img-fluid brand-img"
+                                                            src="assets/img/marcas/HP.png" alt="Brand Logo" "></a>
+                                            </div>
+                                            <div class=" col-3 p-md-5">
+                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                src="assets/img/marcas/epsonn.png" alt="Brand Logo" "></a>
+                                            </div>
+                                            <div class=" col-3 p-md-5">
+                                                            <a href="#"><img class="img-fluid brand-img"
+                                                                    src="assets/img/marcas/BROTHER.png" alt="Brand Logo" "></a>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                   
+                                  
+                                    <div class=" carousel-item">
+                                                                <div class="row">
+                                                                    <div class="col-3 p-md-5">
+                                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                                src="assets/img/marcas/MSII.png"
+                                                                                alt="Brand Logo"></a>
+                                                                    </div>
+                                                                    <div class="col-3 p-md-5">
+                                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                                src="assets/img/marcas/xiaomi.png"
+                                                                                alt="Brand Logo"></a>
+                                                                    </div>
+                                                                    <div class="col-3 p-md-5">
+                                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                                src="assets/img/marcas/samsung.png"
+                                                                                alt="Brand Logo"></a>
+                                                                    </div>
+                                                                    <div class="col-3 p-md-5">
+                                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                                src="assets/img/marcas/DELL.png"
+                                                                                alt="Brand Logo"></a>
+                                                                    </div>
+                                                                </div>
+                                            </div>
+
+
+
+                                            <div class="carousel-item">
+                                                <div class="row">
+                                                    <div class="col-3 p-md-5">
+                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                src="assets/img/marcas/RED.png" alt="Brand Logo"></a>
+                                                    </div>
+                                                    <div class="col-3 p-md-5">
+                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                src="assets/img/marcas/ASUS.png" alt="Brand Logo"></a>
+                                                    </div>
+                                                    <div class="col-3 p-md-5">
+                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                src="assets/img/marcas/INTEL.png" alt="Brand Logo"></a>
+                                                    </div>
+                                                    <div class="col-3 p-md-5">
+                                                        <a href="#"><img class="img-fluid brand-img"
+                                                                src="assets/img/marcas/RYZEN.svg" alt="Brand Logo"></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-1 align-self-center">
+                                    <a class="h1" href="#templatemo-slide-brand" role="button" data-bs-slide="next">
+                                        <i class="text-light fas fa-chevron-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+    <footer class="bg-dark" id="tempaltemo_footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-danger border-bottom pb-3 border-light logo">CONTACTANOS YA</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt fa-fw"></i>
+                            C/ Irigoyen casi Av. Tadeo Haenke; Edif. LONDON TOWER
+                            Cochabamba-Bolivia
+                        </li>
+                        <li>
+                            <i class="fa fa-phone fa-fw"></i>
+                            <a class="text-decoration-none" href="tel:+591 69499844">+591 69499844</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-envelope fa-fw"></i>
+                            <a class="text-decoration-none"
+                                href="mailto:jorgealejandrococa1987@gmail.com">jorgealejandrococa1987@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row text-light mb-4">
+                <div class="col-12 mb-3">
+                    <div class="w-100 my-3 border-top border-light"></div>
+                </div>
+                <div class="col-auto me-auto">
+                    <ul class="list-inline text-left footer-icons">
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank"
+                                href="https://www.facebook.com/profile.php?id=61554301181210"><i
+                                    class="fab fa-facebook-f fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank"
+                                href="https://www.linkedin.com/in/jac-importadora-0a5060268/"><i
+                                    class="fab fa-linkedin fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank"
+                                href="https://wa.me/+59169499844"><i class="fab fa-whatsapp fa-lg fa-fw"></i></a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="w-100 bg-black py-3">
+            <div class="container">
+                <div class="row pt-2">
+                    <div class="col-12">
+                        <p class="text-left text-danger">
+                            Copyright &copy; 2023 Digital Value Solutions
+                            | Diseñado por <a target="_blank">2023 Digital Value Solutions</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <script src="assets/js/jquery-1.11.0.min.js"></script>
+    <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/templatemo.js"></script>
+    <script>
+        function showOverlay(element, nuevoTexto) {
+            element.querySelector(".overlay-text").innerText = nuevoTexto;
+        }
+
+        function hideOverlay(element) {
+            element.querySelector(".overlay-text").innerText = '';
+        }
+    </script>
+    <script>
+        function changeColor(element, color) {
+            var textElements = element.getElementsByClassName("overlay-text");
+            for (var i = 0; i < textElements.length; i++) {
+                textElements[i].style.color = color;
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>

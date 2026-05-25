@@ -1,0 +1,94 @@
+DELIMITER //
+CREATE PROCEDURE ActualizarProducto(IN producto_id_param INT UNSIGNED, IN producto_param VARCHAR(30), IN marca_param VARCHAR(30), IN descripcion_param VARCHAR(60), IN color_param VARCHAR(30), IN especificacion_param VARCHAR(100), IN cantidad_param INT, IN precio_param DOUBLE, IN categoria_id_param INT UNSIGNED)
+BEGIN
+    UPDATE productos
+    SET producto = producto_param, marca = marca_param, descripcion = descripcion_param, color = color_param, especificacion = especificacion_param, cantidad = cantidad_param, precio = precio_param, categoria_id = categoria_id_param
+    WHERE producto_id = producto_id_param;
+END 
+
+
+
+//
+DELIMITER ;
+
+DELIMITER //
+CREATE PROCEDURE InsertarProducto(IN producto_param text, IN marca_param VARCHAR(30), IN descripcion_param mediumTEXT, IN categoria_id_param INT UNSIGNED)
+BEGIN
+    INSERT INTO productos(producto, marca, descripcion,categoria_id)
+    VALUES(producto_param, marca_param, descripcion_param,categoria_id_param);
+END //
+DELIMITER ;
+
+
+DELIMITER //
+CREATE PROCEDURE MostrarProductos()
+BEGIN
+    SELECT p.producto_id, p.producto, p.marca, p.descripcion, p.color, p.especificacion, p.cantidad, p.precio, p.categoria_id, c.categoria
+    FROM productos p
+    INNER JOIN categorias c ON p.categoria_id = c.categoria_id;
+END //
+DELIMITER ;
+
+
+
+
+
+
+
+DELIMITER //
+CREATE PROCEDURE EliminarProducto(IN producto_id_param INT UNSIGNED)
+BEGIN
+    DELETE FROM productos WHERE producto_id = producto_id_param;
+END //
+DELIMITER ;
+
+
+
+
+DELIMITER //
+CREATE PROCEDURE InsertarImagenes(IN imagen_pm LONGBLOB, producto_id_pm INT UNSIGNED)
+BEGIN
+    INSERT INTO productoimg(imagen, producto_id)
+    VALUES(imagen_pm,producto_id_pm);
+END //
+DELIMITER ;
+
+
+
+
+
+INSERT INTO productos(producto, marca, descripcion, color, especificacion, cantidad, precio, categoria_id)
+    VALUES("prueba","prueba", "prueba", "prueba", "prueba", 1, 12, 13);
+
+
+
+
+
+
+
+************************************CATEGORIAS*****************************
+DELIMITER //
+CREATE PROCEDURE MostrarCategorias()
+BEGIN
+    SELECT categorias, imagen FROM categorias;
+END //
+DELIMITER ;
+
+DELIMITER //
+CREATE PROCEDURE InsertarCategoria(IN categoria_param VARCHAR(30))
+BEGIN
+    INSERT INTO categorias(categoria)
+    VALUES(categoria_param);
+END //
+DELIMITER ;
+
+DELIMITER //
+CREATE PROCEDURE EliminarCategoria(IN categoria_id_param INT UNSIGNED)
+BEGIN
+    DELETE FROM categorias WHERE categoria_id = categoria_id_param;
+END //
+DELIMITER ;
+
+
+ALTER TABLE categorias
+MODIFY COLUMN imagen LONGBLOB;

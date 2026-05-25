@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>VENTA DE EQUIPOS DE COMPUTACIÓN Y TECNOLOGÍA EN GENERAL - JAC</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Encuentra las mejores tarjetas gráficas, computadoras, monitores e impresoras en nuestra tienda. Ofrecemos una amplia selección de productos de alta calidad a precios competitivos. ¡Compra ahora y mejora tu experiencia informática!">
+    <meta name="keywords" content="tarjetas gráficas, computadoras, monitores, impresoras">
+    <link rel="canonical" href="https://importadorajac.com">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/JAC.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/templatemo.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A==" crossorigin="" />
+    <style> .navbar-nav > .nav-item:hover {background-color: #dc3545 !important; }</style>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+
+</head>
+
+<body class="bg-sgray">
+
+    <nav class="navbar navbar-expand-lg bg-dark navbar-light d-none d-lg-block" id="templatemo_nav_top">
+        <div class="container text-light">
+            <div class="w-100 d-flex justify-content-between">
+                <div>
+                    <i class="fa fa-envelope mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="mailto:jorgealejandrococa1987@gmail.com">jorgealejandrococa1987@gmail.com</a>
+                    <i class="fa fa-phone mx-2"></i>
+                    <a class="navbar-sm-brand text-light text-decoration-none" href="tel:+591 69499844">+591 69499844</a>
+                </div>
+                <div>
+                    <a class="text-light fs-5" href="https://www.facebook.com/profile.php?id=61554301181210" target="_blank" rel="sponsored"><i class="fab fa-facebook-f fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light fs-5" href="https://www.linkedin.com/in/jac-importadora-0a5060268/" target="_blank"><i class="fab fa-linkedin fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light fs-5" href="https://api.whatsapp.com/send?phone=59169499844" target="_blank"><i class="fab fa-whatsapp fa-sm fa-fw me-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg navbar-light shadow bg-sblack" >
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand text-success align-self-center" href="/">
+                <img class="img-profile" src="/assets/img/reverseJAC.png" alt="JAC LOGO" style="width: 150px;">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#templatemo_main_nav" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="align-self-center collapse navbar-collapse flex-fill d-lg-flex justify-content-lg-between"
+                id="templatemo_main_nav">
+                <div class="flex-fill">
+                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="/shop">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+
+                            <a class="nav-link text-white" href="/about">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+
+                            <a class="nav-link text-white" href="/contact">Contactos</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <a class="d-flex align-items-center text-white no-underline" href="https://wa.me/+59169499844"
+                    target="_blank">
+                    <i class="fab fa-whatsapp me-2 text-success "></i>
+                    <p class="mb-0">+591 69499844</p>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid bg-danger text-white py-5 ">
+        <div class="col-md-6 m-auto text-center">
+            <h1 class="h1">Contáctanos</h1>
+            <p>
+                PREGUNTAS, DUDAS, RECLAMOS Y OBSERVACIONES
+            </p>
+        </div>
+    </div>
+ <div class="container py-5 ">
+    <div class="row py-5">
+        <form id="formemail" class="col-md-9 m-auto" method="post" role="form">
+            <div class="row">
+                <div class="form-group col-md-6 mb-3">
+                    <label for="inputname">Nombre Completo</label>
+                    <input type="text" class="form-control mt-1" id="name" name="name" required placeholder="Nombre Completo">
+                </div>
+                <div class="form-group col-md-6 mb-3">
+                    <label for="inputemail">Email</label>
+                    <input type="email" class="form-control mt-1" id="email" name="email" required placeholder="Email" >
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="inputsubject">Motivo</label>
+                <input type="text" class="form-control mt-1" id="subject" name="subject" required placeholder="Motivo" >
+            </div>
+            <div class="mb-3">
+                <label for="inputmessage">Mensaje</label>
+                <textarea class="form-control mt-1" id="message" name="message" required placeholder="Mensaje" rows="8" ></textarea>
+            </div>
+            <div class="row">
+                <div class="col text-end mt-2">
+                    <button type="button" class="btn btn-danger btn-lg px-3" onclick="sendEmail()">Enviar Mensaje</button>
+                </div>
+            </div>
+            <center>
+                <div id="messageR" class="col-lg-6 mb-4 mt-3" style="display: none;">
+                    <div id="messageC" class="card"></div>
+                </div>
+            </center>
+        </form>
+  
+
+    </div>
+</div>
+<!-- End Contact -->
+
+    <!-- Start Map -->
+    <div class="container my-5">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d475.95089092235463!2d-66.18383769858686!3d-17.38262772007424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e375f4c325c231%3A0xb53fa2145a0be7ec!2sEdif.%20London%20Tower!5e0!3m2!1ses-419!2sbo!4v1702756746190!5m2!1ses-419!2sbo" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <!-- Ena Map -->
+
+
+
+    <!-- Start Footer -->
+    <footer class="bg-dark" id="tempaltemo_footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-danger border-bottom pb-3 border-light logo">CONTACTANOS YA</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt fa-fw"></i>
+                            C/ Irigoyen casi Av. Tadeo Haenke; Edif. LONDON TOWER
+                                Cochabamba-Bolivia
+                        </li>
+                        <li>
+                            <i class="fa fa-phone fa-fw"></i>
+                            <a class="text-decoration-none" href="tel:+591 69499844">+591 69499844</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-envelope fa-fw"></i>
+                            <a class="text-decoration-none" href="mailto:jorgealejandrococa1987@gmail.com">jorgealejandrococa1987@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row text-light mb-4">
+                <div class="col-12 mb-3">
+                    <div class="w-100 my-3 border-top border-light"></div>
+                </div>
+                <div class="col-auto me-auto">
+                    <ul class="list-inline text-left footer-icons">
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.facebook.com/profile.php?id=61554301181210"><i class="fab fa-facebook-f fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.linkedin.com/in/jac-importadora-0a5060268/"><i class="fab fa-linkedin fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://api.whatsapp.com/send?phone=59169499844"><i class="fab fa-whatsapp fa-lg fa-fw"></i></a>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="w-100 bg-black py-3">
+            <div class="container">
+                <div class="row pt-2">
+                    <div class="col-12">
+                        <p class="text-left text-danger">
+                            Copyright &copy; 2023 HighDev
+                            | Diseñado por <a  target="_blank">HighDev</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="assets/js/jquery-1.11.0.min.js"></script>
+    <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/templatemo.js"></script>
+    <script src="assets/js/emailsend.js"></script>
+
+</body>
+
+</html>

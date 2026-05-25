@@ -1,0 +1,46 @@
+JACDB
+*****NUEVA*****
+CREATE TABLE productos( producto_id INT UNSIGNED Auto_increment PRIMARY KEY NOT NULL, producto VARCHAR(30), 
+marca VARCHAR(30),descripcion MediumText, categoria_id INT UNSIGNED,
+foreign key (categoria_id) references categorias(categoria_id));
+
+
+DROP PROCEDURE IF EXISTS nombre_del_procedimiento;
+
+
+*****ANTIGUA*****
+CREATE TABLE productos( producto_id INT UNSIGNED Auto_increment PRIMARY KEY NOT NULL, producto VARCHAR(30), 
+marca VARCHAR(30),descripcion VARCHAR(60), color VARCHAR(30), 
+especificacion VARCHAR(100), cantidad INT, precio DOUBLE, categoria_id INT UNSIGNED,
+foreign key (categoria_id) references categorias(categoria_id));
+
+
+
+CREATE TABLE categorias(categoria_id INT UNSIGNED Auto_increment PRIMARY KEY NOT
+NULL, categoria VARCHAR(30));
+
+
+CREATE TABLE productoimg( producto_im INT UNSIGNED Auto_increment PRIMARY KEY
+NOT NULL, imagen MEDIUMBLOB, producto_id INT UNSIGNED,
+foreign key (producto_id) references productos(producto_id));
+
+
+dashadm
+
+CREATE TABLE Admin(usuario_id INT UNSIGNED Auto_increment PRIMARY KEY NOT NULL,
+usuario VARCHAR(30),
+password VARCHAR(200), correo varchar(50));
+
+prueba,prueba,prueba
+
+
+LONGBLOB
+
+
+
+
+
+
+
+
+
